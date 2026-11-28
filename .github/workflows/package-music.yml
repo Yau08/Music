@@ -30,7 +30,7 @@ jobs:
           if [ -d "MainMusic" ]; then
             zip -r dist/main.zip MainMusic
           fi
-          if [ -d "SelectedMuisc" ]; then
+          if [ -d "SelectedMusic" ]; then
             zip -r dist/select.zip SelectedMuisc
           fi
           ls -lh dist/
