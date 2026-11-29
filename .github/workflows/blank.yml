@@ -28,10 +28,10 @@ jobs:
         run: |
           mkdir -p dist
           if [ -d "MainMusic" ]; then
-            zip -r dist/main.zip MainMusic
+            zip -r "dist/主要音乐合集.zip" MainMusic
           fi
           if [ -d "SelectedMusic" ]; then
-            zip -r dist/select.zip SelectedMusic
+            zip -r "dist/精选音乐合集.zip" SelectedMusic
           fi
           ls -lh dist/
 
